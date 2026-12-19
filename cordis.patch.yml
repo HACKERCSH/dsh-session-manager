@@ -1,0 +1,6 @@
+# dsh-session-manager — profile patch shipped inside the bundle.
+# The package manifest points dsh.bundle.patch here, so installing the bundle
+# applies this row automatically.
+- insert:
+    - id: session-manager
+      name: 'dsh-session-manager'

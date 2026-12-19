@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session manager",
+    "description": "Manage every session in this profile from one page: see each session's working directory and workspace, change a working directory, move a session to a new workspace, and permanently delete sessions. Adds a Session manager page in Settings (after Session migration) and the session_manager agent tool. Sessions open in this process cannot be deleted; a live session's directory change takes effect when the session next starts. A stored session whose directory changes is rebuilt under a new session id, and the old id keeps resolving to it while this Host process runs."
+  }
+}
